@@ -19,13 +19,3 @@ jobs:
         run: docker run --rm calculator-tests
 
 
-#         Yeh workflow kya karega?
-# Jab aap GitHub par code push karein ya pull request banayein, workflow:
-# Code GitHub se lega.
-# Dockerfile se Docker image build karega.
-# Container chala kar uske andar pytest tests run karega.
-# Test pass hon to run par green check mark dikhayega; fail hon to red cross.
-
-# git add .github/workflows/docker-ci.yml
-# git commit -m "Add Docker build and test workflow"
-# git push

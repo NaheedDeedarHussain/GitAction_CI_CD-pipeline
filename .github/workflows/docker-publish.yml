@@ -37,6 +37,3 @@ jobs:
           push: true
           tags: ghcr.io/${{ github.repository }}:latest
 
-# git add .github/workflows/docker-publish.yml
-# git commit -m "Add Docker image publishing workflow"
-# git push
