@@ -17,5 +17,3 @@ jobs:
 
       - name: Run tests inside Docker
         run: docker run --rm calculator-tests
-
-
